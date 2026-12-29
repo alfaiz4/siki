@@ -1,0 +1,12 @@
+{
+  "name": "bot-wa-ai",
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@google/genai": "latest",
+    "baileys": "latest",
+    "dotenv": "latest"
+  }
+}
